@@ -47,6 +47,7 @@ Mỗi quyết định một gạch đầu dòng, ghi kèm nguồn trong ngoặc 
 - Tên tệp plan: docs/plans/task-search-filter.md
 - `node check.mjs plan <tệp plan>`: Kết quả: 7/7 mục đạt.
 - Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): Bản đầu Task 2 gộp cả parse + filter + api.md; tách thành Task 2 (parse/chuẩn hoá), Task 3 (lọc trong handleListTasks), Task 4 (cập nhật docs/api.md + kiểm kết hợp). Mỗi task có Run/Expected cụ thể.
+- Nâng cao: đã tự viết `docs/own-plan.md` (3 task) trước plan của agent, rồi so sánh trong `PLAN_COMPARISON.md`.
 
 ## 5. Số liệu
 
