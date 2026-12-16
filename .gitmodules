@@ -1,0 +1,4 @@
+[submodule "ai-critique/todo-sort"]
+	path = ai-critique/todo-sort
+	url = https://github.com/Breaveluv/CNTT4_AIDD_Session08_S1.git
+	branch = ai-critique
